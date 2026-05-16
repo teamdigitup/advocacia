@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Perguntas Frequentes — Castellari Advocacia</title>
+<meta name="description" content="Tire suas dúvidas sobre consultas, honorários, prazos e processos jurídicos. Perguntas frequentes da Castellari Advocacia."/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Perguntas Frequentes — Castellari Advocacia"/>
+<meta property="og:description" content="Tire suas dúvidas sobre consultas, honorários, prazos e processos jurídicos. Respostas claras e diretas."/>
+<meta property="og:url" content="https://castellariadvocacia.com.br/faq.html"/>
+<meta property="og:site_name" content="Castellari Advocacia"/>
+<meta property="og:locale" content="pt_BR"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="advocacia.css"/>
+<script src="nav.js" defer></script>
+<style>
+.faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.faq-category { margin-bottom: 48px; }
+.faq-category-title {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .65rem; font-weight: 700; letter-spacing: 2.5px;
+  text-transform: uppercase; color: var(--gold3);
+  margin-bottom: 20px; padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 10px;
+}
+.faq-category-title svg { stroke: var(--gold3); }
+.faq-item {
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.faq-item:last-child { border-bottom: none; }
+.faq-question {
+  width: 100%; background: none; border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 18px 0; text-align: left; font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1rem; font-weight: 400; color: var(--white); transition: color .2s;
+}
+.faq-question:hover { color: var(--gold4); }
+.faq-question.open { color: var(--gold4); }
+.faq-icon {
+  width: 28px; height: 28px; background: rgba(184,134,11,.08);
+  border: 1px solid var(--border); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  transition: all .3s;
+}
+.faq-icon svg { stroke: var(--gold3); transition: transform .3s; }
+.faq-question.open .faq-icon { background: rgba(184,134,11,.15); border-color: var(--border2); }
+.faq-question.open .faq-icon svg { transform: rotate(45deg); }
+.faq-answer {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .85rem; color: var(--muted); line-height: 1.8;
+  max-height: 0; overflow: hidden; transition: max-height .4s ease, padding .3s;
+  padding: 0;
+}
+.faq-answer.open { max-height: 400px; padding-bottom: 18px; }
+.faq-answer a { color: var(--gold4); text-decoration: underline; }
+@media(max-width: 768px) { .faq-grid { grid-template-columns: 1fr; gap: 0; } }
+</style>
+</head>
+<body>
+<div id="nav-slot"></div>
+
+<div class="adv-page-header">
+  <div class="adv-page-header-grid"></div>
+  <div class="adv-eyebrow" style="justify-content:center">Perguntas Frequentes</div>
+  <h1 class="adv-title">Tire suas <em>dúvidas</em></h1>
+  <p class="adv-subtitle">Respostas claras para as perguntas mais comuns sobre nossos serviços, honorários e processos jurídicos.</p>
+</div>
+
+<section class="adv-section">
+  <div class="adv-container">
+    <div class="faq-grid">
+
+      <!-- COLUNA 1 -->
+      <div>
+        <div class="faq-category">
+          <div class="faq-category-title">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Consultas e Atendimento
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Como agendar uma consulta?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Você pode agendar pelo WhatsApp, pelo formulário de contato do site ou por e-mail. Nossa equipe responde em até 2 horas úteis para confirmar data e horário. Atendemos presencialmente no Itaim Bibi e online por videoconferência.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              O escritório atende online?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Sim. Realizamos consultas e acompanhamento de processos integralmente online por videoconferência. Atendemos clientes em todo o Brasil. A assinatura de documentos pode ser feita digitalmente com validade jurídica.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Qual o horário de atendimento?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Atendemos de segunda a sexta-feira, das 9h às 18h. Para urgências, disponibilizamos atendimento via WhatsApp fora do horário comercial. Consultas aos sábados podem ser agendadas mediante disponibilidade.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              A primeira consulta é paga?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Sim. A consulta inicial é remunerada e tem duração de até 1 hora. Nela analisamos seu caso, apresentamos as possibilidades jurídicas e os próximos passos. O valor é informado no momento do agendamento e pode ser abatido dos honorários caso você contrate o escritório.</div>
+          </div>
+        </div>
+
+        <div class="faq-category">
+          <div class="faq-category-title">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+            Direito de Família
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Quanto tempo demora um divórcio?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">O divórcio consensual extrajudicial (em cartório) pode ser concluído em 30 a 60 dias. O divórcio consensual judicial leva de 2 a 6 meses. Já o divórcio litigioso (quando há conflito) pode durar de 1 a 3 anos, dependendo da complexidade e da vara judicial.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              É possível fazer o inventário sem ir ao cartório?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Sim. O inventário extrajudicial pode ser feito em cartório quando todos os herdeiros são maiores, capazes e estão de acordo com a partilha. É mais rápido e menos custoso que o inventário judicial. Nossos advogados cuidam de toda a documentação necessária.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Como funciona a guarda compartilhada?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Na guarda compartilhada, ambos os pais têm responsabilidade igual sobre as decisões importantes da vida dos filhos (educação, saúde, lazer). A residência principal pode ser fixada com um dos pais. É a modalidade preferida pela legislação brasileira quando não há impedimento.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLUNA 2 -->
+      <div>
+        <div class="faq-category">
+          <div class="faq-category-title">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            Honorários e Pagamento
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Como são calculados os honorários?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Os honorários variam conforme a complexidade do caso, o tempo estimado de trabalho e o valor envolvido. Podem ser fixados como valor fixo, percentual sobre o resultado ou mensalidade (retainer). Apresentamos uma proposta detalhada após a consulta inicial, sempre dentro dos parâmetros da tabela OAB/SP.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              O escritório aceita parcelamento?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Sim. Trabalhamos com parcelamento dos honorários conforme negociação. Aceitamos transferência bancária, PIX e cartão de crédito. Para casos de longa duração, estruturamos pagamentos mensais alinhados ao andamento do processo.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Existe cobrança por êxito?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Em determinados tipos de ação, como indenizações e recuperação de créditos, é possível estruturar honorários com componente de êxito — uma porcentagem sobre o valor obtido. Essa modalidade é avaliada caso a caso e formalizada em contrato.</div>
+          </div>
+        </div>
+
+        <div class="faq-category">
+          <div class="faq-category-title">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            Direito Empresarial
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              O escritório atende pequenas empresas?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Sim. Atendemos desde MEIs e startups até grandes grupos empresariais. Para pequenas empresas, oferecemos planos de assessoria jurídica mensal com custo acessível, cobrindo contratos, trabalhista e societário.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              O que é uma holding familiar e quando vale a pena?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Uma holding familiar é uma empresa criada para administrar o patrimônio da família — imóveis, participações societárias e outros ativos. Vale a pena quando há patrimônio relevante a proteger, pois oferece vantagens tributárias na transmissão de bens, proteção contra credores e facilidade no planejamento sucessório.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Quanto tempo leva para abrir uma empresa?
+              <div class="faq-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            </button>
+            <div class="faq-answer">Com toda a documentação em ordem, a abertura de uma empresa em São Paulo leva de 5 a 15 dias úteis. Cuidamos de todo o processo: elaboração do contrato social, registro na Junta Comercial, CNPJ, alvará e inscrições estadual e municipal.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align:center;margin-top:64px;padding-top:48px;border-top:1px solid var(--border)">
+      <div class="adv-eyebrow" style="justify-content:center">Não encontrou sua resposta?</div>
+      <h2 class="adv-title" style="font-size:2rem;margin-bottom:14px">Fale diretamente com um <em>especialista</em></h2>
+      <p class="adv-subtitle" style="margin:0 auto 32px">Nossa equipe responde em até 2 horas úteis.</p>
+      <div class="adv-cta-btns">
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C+tenho+uma+d%C3%BAvida+jur%C3%ADdica+e+gostaria+de+falar+com+um+especialista." target="_blank" class="adv-btn adv-btn-wpp adv-btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Falar no WhatsApp
+        </a>
+        <a href="contato.html" class="adv-btn adv-btn-outline adv-btn-lg">Enviar Mensagem</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+function toggleFaq(btn) {
+  const answer = btn.nextElementSibling;
+  const isOpen = btn.classList.contains('open');
+  // Fecha todos
+  document.querySelectorAll('.faq-question.open').forEach(q => {
+    q.classList.remove('open');
+    q.nextElementSibling.classList.remove('open');
+  });
+  // Abre o clicado se estava fechado
+  if (!isOpen) {
+    btn.classList.add('open');
+    answer.classList.add('open');
+  }
+}
+</script>
+
+<div id="footer-slot"></div>
+</body>
+</html>

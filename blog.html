@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Artigos Jurídicos — Castellari Advocacia</title>
+<meta name="description" content="Artigos e orientações jurídicas sobre Direito de Família, Empresarial, Tributário e Planejamento Patrimonial. Conteúdo da Castellari Advocacia."/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Artigos Jurídicos — Castellari Advocacia"/>
+<meta property="og:description" content="Orientações jurídicas sobre Direito de Família, Empresarial, Tributário e Planejamento Patrimonial escritas pelos especialistas da Castellari Advocacia."/>
+<meta property="og:url" content="https://castellariadvocacia.com.br/blog.html"/>
+<meta property="og:site_name" content="Castellari Advocacia"/>
+<meta property="og:locale" content="pt_BR"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="advocacia.css"/>
+<script src="nav.js" defer></script>
+<style>
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.blog-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius2); overflow: hidden; transition: all .3s;
+  display: flex; flex-direction: column;
+}
+.blog-card:hover { border-color: var(--border2); transform: translateY(-4px); box-shadow: 0 0 30px rgba(184,134,11,.1); }
+.blog-card-header {
+  padding: 28px 28px 0;
+  display: flex; align-items: center; gap: 10px; margin-bottom: 16px;
+}
+.blog-tag {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .6rem; font-weight: 700; letter-spacing: 1.5px;
+  text-transform: uppercase; color: var(--gold3);
+  background: rgba(184,134,11,.08); border: 1px solid var(--border);
+  border-radius: 2px; padding: 3px 10px;
+}
+.blog-date {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .68rem; color: var(--muted);
+}
+.blog-card-body { padding: 0 28px 28px; flex: 1; display: flex; flex-direction: column; }
+.blog-title {
+  font-size: 1.15rem; font-weight: 400; color: var(--white);
+  line-height: 1.4; margin-bottom: 12px; letter-spacing: .2px;
+}
+.blog-excerpt {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .8rem; color: var(--muted); line-height: 1.75; flex: 1; margin-bottom: 20px;
+}
+.blog-author {
+  display: flex; align-items: center; gap: 10px;
+  padding-top: 16px; border-top: 1px solid var(--border);
+}
+.blog-author-avatar {
+  width: 32px; height: 32px; background: var(--grad-gold); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .65rem; font-weight: 700; color: #0a0a0a; flex-shrink: 0;
+}
+.blog-author-name {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .75rem; font-weight: 600; color: var(--text);
+}
+.blog-author-role {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .65rem; color: var(--muted);
+}
+.blog-featured {
+  background: var(--card); border: 1px solid var(--border2);
+  border-radius: var(--radius2); padding: 48px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+  margin-bottom: 48px; position: relative; overflow: hidden;
+}
+.blog-featured::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--grad-gold);
+}
+.blog-featured-tag {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .6rem; font-weight: 700; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--gold3);
+  background: rgba(184,134,11,.1); border: 1px solid var(--border2);
+  border-radius: 2px; padding: 4px 12px; display: inline-block; margin-bottom: 16px;
+}
+.blog-featured-title {
+  font-size: 1.8rem; font-weight: 300; color: var(--white);
+  line-height: 1.25; margin-bottom: 16px; letter-spacing: -.3px;
+}
+.blog-featured-title em { font-style: italic; color: var(--gold4); }
+.blog-featured-excerpt {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .88rem; color: var(--muted); line-height: 1.8; margin-bottom: 24px;
+}
+.blog-featured-visual {
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 32px; text-align: center;
+}
+.blog-featured-icon {
+  width: 80px; height: 80px; background: rgba(184,134,11,.1); border: 1px solid var(--border2);
+  border-radius: 20px; display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px;
+}
+.blog-featured-icon svg { stroke: var(--gold4); }
+.blog-featured-visual-title {
+  font-size: 1.1rem; font-weight: 400; color: var(--white); margin-bottom: 8px;
+}
+.blog-featured-visual-sub {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .75rem; color: var(--muted); line-height: 1.6;
+}
+.blog-filters {
+  display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 36px;
+}
+.blog-filter {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: .72rem; font-weight: 600; letter-spacing: 1px;
+  text-transform: uppercase; padding: 7px 18px; border-radius: 2px;
+  border: 1px solid var(--border); color: var(--muted);
+  background: transparent; cursor: pointer; transition: all .2s;
+}
+.blog-filter:hover, .blog-filter.active {
+  border-color: var(--border2); color: var(--gold4); background: rgba(184,134,11,.06);
+}
+@media(max-width: 1024px) { .blog-grid { grid-template-columns: 1fr 1fr; } .blog-featured { grid-template-columns: 1fr; gap: 32px; } }
+@media(max-width: 600px) { .blog-grid { grid-template-columns: 1fr; } .blog-featured { padding: 28px 20px; } }
+</style>
+</head>
+<body>
+<div id="nav-slot"></div>
+
+<div class="adv-page-header">
+  <div class="adv-page-header-grid"></div>
+  <div class="adv-eyebrow" style="justify-content:center">Artigos Jurídicos</div>
+  <h1 class="adv-title">Conhecimento que <em>protege</em></h1>
+  <p class="adv-subtitle">Orientações jurídicas escritas pelos especialistas da Castellari Advocacia sobre os temas que mais impactam sua vida e seus negócios.</p>
+</div>
+
+<section class="adv-section">
+  <div class="adv-container">
+
+    <!-- DESTAQUE -->
+    <div class="blog-featured reveal">
+      <div>
+        <span class="blog-featured-tag">Artigo em Destaque · Direito de Família</span>
+        <h2 class="blog-featured-title">Divórcio com filhos: <em>o que você precisa saber</em> antes de iniciar o processo</h2>
+        <p class="blog-featured-excerpt">Guarda, alimentos, visitas e partilha de bens — entenda como cada um desses aspectos funciona na prática e como proteger os interesses dos seus filhos durante o processo de separação.</p>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:24px">
+          <div class="blog-author-avatar">FV</div>
+          <div>
+            <div class="blog-author-name">Dra. Flávia Villeneuve</div>
+            <div class="blog-author-role">Especialista em Direito de Família · Janeiro 2025</div>
+          </div>
+        </div>
+        <a href="contato.html" class="adv-btn adv-btn-gold">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Consultar sobre este tema
+        </a>
+      </div>
+      <div class="blog-featured-visual">
+        <div class="blog-featured-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div class="blog-featured-title" style="font-size:1rem;margin-bottom:8px">Pontos abordados</div>
+        <div style="display:flex;flex-direction:column;gap:8px;text-align:left">
+          <div style="display:flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:.78rem;color:var(--muted)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--gold3)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Tipos de guarda e como escolher</div>
+          <div style="display:flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:.78rem;color:var(--muted)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--gold3)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Como calcular a pensão alimentícia</div>
+          <div style="display:flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:.78rem;color:var(--muted)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--gold3)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Partilha de bens com filhos menores</div>
+          <div style="display:flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:.78rem;color:var(--muted)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--gold3)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Mediação como alternativa ao litígio</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FILTROS -->
+    <div class="blog-filters">
+      <button class="blog-filter active">Todos</button>
+      <button class="blog-filter">Direito de Família</button>
+      <button class="blog-filter">Direito Empresarial</button>
+      <button class="blog-filter">Planejamento Patrimonial</button>
+      <button class="blog-filter">Direito Tributário</button>
+      <button class="blog-filter">Direito Imobiliário</button>
+    </div>
+
+    <!-- GRID -->
+    <div class="blog-grid">
+
+      <div class="blog-card reveal">
+        <div class="blog-card-header">
+          <span class="blog-tag">Família</span>
+          <span class="blog-date">Fevereiro 2025</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-title">Inventário extrajudicial: quando é possível e como funciona</div>
+          <p class="blog-excerpt">Entenda quando o inventário pode ser feito em cartório, quais são os requisitos e como o processo é mais rápido e econômico do que o judicial.</p>
+          <div class="blog-author">
+            <div class="blog-author-avatar">FV</div>
+            <div>
+              <div class="blog-author-name">Dra. Flávia Villeneuve</div>
+              <div class="blog-author-role">Direito de Família e Sucessões</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal">
+        <div class="blog-card-header">
+          <span class="blog-tag">Empresarial</span>
+          <span class="blog-date">Janeiro 2025</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-title">Acordo de sócios: por que toda empresa precisa de um</div>
+          <p class="blog-excerpt">O acordo de sócios previne conflitos, define regras de saída e protege o negócio em situações críticas. Saiba o que não pode faltar no seu.</p>
+          <div class="blog-author">
+            <div class="blog-author-avatar">LC</div>
+            <div>
+              <div class="blog-author-name">Dr. Lorenzo Castellari</div>
+              <div class="blog-author-role">Direito Empresarial e Societário</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal">
+        <div class="blog-card-header">
+          <span class="blog-tag">Patrimônio</span>
+          <span class="blog-date">Dezembro 2024</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-title">Holding familiar: proteção patrimonial e planejamento sucessório</div>
+          <p class="blog-excerpt">Como estruturar uma holding familiar para proteger seu patrimônio, reduzir impostos na transmissão de bens e facilitar a sucessão.</p>
+          <div class="blog-author">
+            <div class="blog-author-avatar">AV</div>
+            <div>
+              <div class="blog-author-name">Dra. Antonella Vasquez</div>
+              <div class="blog-author-role">Planejamento Patrimonial</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal">
+        <div class="blog-card-header">
+          <span class="blog-tag">Tributário</span>
+          <span class="blog-date">Novembro 2024</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-title">ITCMD 2025: o que muda na tributação de heranças e doações</div>
+          <p class="blog-excerpt">As mudanças no ITCMD impactam diretamente o planejamento sucessório. Entenda o que muda e como se preparar para reduzir o impacto tributário.</p>
+          <div class="blog-author">
+            <div class="blog-author-avatar">HM</div>
+            <div>
+              <div class="blog-author-name">Dra. Helena Montovani</div>
+              <div class="blog-author-role">Direito Tributário</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal">
+        <div class="blog-card-header">
+          <span class="blog-tag">Imobiliário</span>
+          <span class="blog-date">Outubro 2024</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-title">Due diligence imobiliária: como evitar surpresas na compra de imóveis</div>
+          <p class="blog-excerpt">Antes de assinar qualquer contrato de compra e venda, é essencial verificar a situação jurídica do imóvel. Saiba o que analisar.</p>
+          <div class="blog-author">
+            <div class="blog-author-avatar">MA</div>
+            <div>
+              <div class="blog-author-name">Dr. Matteo Alencar</div>
+              <div class="blog-author-role">Direito Imobiliário</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal">
+        <div class="blog-card-header">
+          <span class="blog-tag">Digital</span>
+          <span class="blog-date">Setembro 2024</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-title">LGPD na prática: o que sua empresa precisa fazer agora</div>
+          <p class="blog-excerpt">A Lei Geral de Proteção de Dados já está em vigor e as multas são reais. Veja o checklist de adequação que toda empresa deve seguir.</p>
+          <div class="blog-author">
+            <div class="blog-author-avatar">EB</div>
+            <div>
+              <div class="blog-author-name">Dr. Enzo Bittencourt</div>
+              <div class="blog-author-role">Compliance e Direito Digital</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:48px">
+      <p style="font-family:'Inter',sans-serif;font-size:.85rem;color:var(--muted);margin-bottom:24px">Tem uma dúvida jurídica específica? Fale diretamente com um especialista.</p>
+      <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C+li+um+artigo+no+site+e+gostaria+de+tirar+uma+d%C3%BAvida." target="_blank" class="adv-btn adv-btn-gold">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Consultar um especialista
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<script>
+// Filtros do blog
+document.querySelectorAll('.blog-filter').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.blog-filter').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  });
+});
+</script>
+
+<div id="footer-slot"></div>
+</body>
+</html>
